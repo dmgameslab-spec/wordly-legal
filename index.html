@@ -1,209 +1,184 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — Wordly: Word Game with Friends</title>
+<title>Privacy Policy · Політика конфіденційності — Wordly</title>
 <style>
-  body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;
-       margin:40px auto;padding:0 20px;line-height:1.6;color:#26243a}
-  h1,h2{color:#4b3fae} h1{font-size:1.6em} h2{font-size:1.2em;margin-top:1.6em}
-  hr{border:none;border-top:1px solid #ddd;margin:3em 0}
-  .muted{color:#777;font-size:.9em}
+  body{font:1rem/1.65 system-ui,sans-serif;max-width:46rem;margin:auto;padding:2rem 1.25rem 5rem;color:#26243a}
+  h1,h2,h3{line-height:1.25;color:#392b8f}
+  h1,h2{font-size:1.65rem;margin:1.5rem 0 .5rem}
+  h3{font-size:1.18rem;margin:1.8rem 0 .5rem}
+  a{color:#4332ac;text-underline-offset:.18em;overflow-wrap:anywhere}
+  nav{display:flex;gap:1.5rem}
+  section{padding-top:.5rem}
+  section+section{margin-top:3rem;border-top:1px solid #cbc9df}
+  p{margin:.6rem 0}
+  li{margin:.55rem 0}
+  .note{background:#f4f2ff;padding:1rem;border-radius:.75rem}
 </style>
 </head>
 <body>
+<nav aria-label="Language"><a href="#en">English</a><a href="#uk" lang="uk">Українська</a></nav>
+<main>
+<section id="en">
+<h1>Wordly privacy policy</h1>
+<p><strong>Wordly: Word Game with Friends</strong> (com.denmar.wordly)<br>
+DM Games Lab (Denys Marchuk) · Effective December 24, 2026</p>
+<p class="note">Wordly has no ads and we do not sell your data. In Android versions that offer
+analytics, it is off by default. You can play without it. To change your choice, open
+<strong>Settings → Help improve Wordly</strong>.</p>
 
-<h1>Privacy Policy — Wordly: Word Game with Friends</h1>
-<p class="muted">App: <b>Wordly: Word Game with Friends</b> (com.denmar.wordly) ·
-Developer: <b>DM Games Lab (Denys Marchuk)</b> ·
-Effective date: <b>July 12, 2026</b></p>
+<h3>What stays on your device?</h3>
+<p>Wordly saves your nickname, settings, unfinished games, statistics, streaks and daily game
+history on your device. Clearing app storage removes local progress and preferences.
+Some information also goes to online services as described below.</p>
 
-<h2>Summary</h2>
-<p>Wordly is a word-guessing game. It has no user accounts, no advertising, no
-analytics trackers, and it does not sell data. The only data that leaves your
-device is the minimum needed for online multiplayer: an anonymous identifier,
-the nickname you choose, and your game progress during a match. Multiplayer
-data is automatically deleted within 7 days.</p>
+<h3>What happens when you set up Wordly or play online?</h3>
+<p>When you confirm your nickname or use multiplayer, Wordly uses Google Firebase Authentication
+to create or reuse an anonymous player ID. You do not need to give us your real name, email
+address or phone number. Google processes technical information such as IP addresses to
+operate and secure these services.</p>
+<p>For multiplayer, Cloud Firestore stores the room code, player IDs, nicknames, game settings,
+puzzle words, progress, timestamps, scores and results. We use these to admit players,
+show progress and rank results. Signed-in players with the room code can see the waiting
+room and player list. Once play begins, only participants can access the match and its results.
+Choose a nickname you are comfortable sharing and keep the room code private.</p>
+<p>For the daily puzzle, the app may ask Firestore for a shared word by language and day.
+If the service is unavailable, the app selects a word locally.</p>
 
-<h2>1. Data we collect</h2>
+<h3>What does optional Android analytics send?</h3>
+<p>If you turn on <strong>Help improve Wordly</strong>, we use Amplitude to measure how
+people use Wordly, which puzzles are difficult and how often players finish games.
+Depending on what you do, events may include:</p>
 <ul>
-  <li><b>Anonymous identifier.</b> When you use multiplayer, the app creates an
-  anonymous account via Google Firebase Authentication. It is a random ID not
-  linked to your name, email, phone number or any other real-world identity.</li>
-  <li><b>Nickname.</b> A name you type yourself (up to 16 characters). It is
-  shown to the other players in your game room. Please do not use your real
-  full name if you prefer not to share it.</li>
-  <li><b>Gameplay data in multiplayer.</b> While you play an online match we
-  transmit your progress (guessed words within the match, current position,
-  results and timing) so that other players in the same room can see the race.</li>
-  <li><b>Technical data.</b> Google Firebase, our hosting provider, processes
-  standard technical information (such as IP address) transiently to deliver
-  the service, as described in
-  <a href="https://firebase.google.com/support/privacy">Firebase Privacy and
-  Security</a>.</li>
+<li>App launches, language selection, setup, tutorial and statistics views, session and event
+times, platform, app version and a randomly generated installation ID.</li>
+<li>Game mode, daily puzzle date, word length, starts, resumptions, rejected guess events,
+attempt counts and outcomes.</li>
+<li>Room creation, joining, invitation taps, rematches, a random match ID, host status,
+player count, dictionary words selected by the game, word order, time taken, scores,
+completion and early departures.</li>
 </ul>
+<p>Wordly does not send your typed guesses, nickname, room code or Firebase player ID to
+Amplitude. The SDK is configured to disable automatic event capture, advertising ID
+collection, location tracking and IP tracking. Network requests still expose an IP address
+to the receiving service for delivery.</p>
+<p>Turning off analytics stops new analytics events. It does not erase events already sent.
+See the deletion instructions below.</p>
 
-<h2>2. Data stored only on your device</h2>
-<p>Your statistics, streaks, settings (language, theme, sound), unfinished
-games and daily-word history are stored locally on your device and are never
-uploaded anywhere. Uninstalling the app deletes them.</p>
+<h3>How long do we keep data?</h3>
+<p>Wordly sets a seven-day expiry timestamp on each room, player and result record.
+The app restricts access to expired rooms. Expiry does not automatically erase the stored
+records. They may remain in Firebase beyond seven days. Uninstalling Wordly does not
+delete the anonymous Firebase account or server records.</p>
+<p>Amplitude retains events according to the project's retention settings. We use the EU
+region for Amplitude and the Warsaw region for Cloud Firestore. Providers may also process
+data outside your country. We use encrypted connections and Firestore access rules.
+See <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a>
+and <a href="https://amplitude.com/privacy">Amplitude's privacy notice</a>.</p>
 
-<h2>3. What we do NOT collect</h2>
+<h3>Children and families</h3>
+<p>Wordly has no free-text chat or advertising. Parents and guardians can leave analytics
+off or disable it in Settings. Children should ask a parent or guardian before enabling
+analytics or sharing a nickname.</p>
+
+<h3 id="deletion">Your choices, rights and deletion requests</h3>
+<p>Where the GDPR applies, we process information needed to provide the game you request
+under Article 6(1)(b). Optional analytics relies on consent under Article 6(1)(a).
+You can withdraw consent at any time without affecting earlier lawful processing.
+Depending on your location, you may have rights to access, correct, delete, restrict,
+object to processing or obtain a portable copy of your data, and to complain to a
+data protection authority.</p>
+<p>To request deletion of your anonymous Firebase account, match records or analytics data,
+or to ask a privacy question, email DM Games Lab at
+<a href="mailto:dmgameslab@gmail.com">dmgameslab@gmail.com</a>. Mention Wordly and
+what you want deleted. For a match, include the approximate date and nickname if known.
+Because identifiers are random, we may need more information to locate and verify your
+records. Please do not send passwords or identification documents.</p>
+<p>We publish changes at this address with a revised effective date.</p>
+</section>
+
+<section id="uk" lang="uk">
+<h2>Політика конфіденційності Wordly</h2>
+<p><strong>Wordly: Word Game with Friends</strong> (com.denmar.wordly)<br>
+DM Games Lab (Денис Марчук) · Чинна з 24 грудня 2026 року</p>
+<p class="note">У Wordly немає реклами. Ми не продаємо ваші дані. У версіях для Android,
+які підтримують аналітику, її початково вимкнено. Ви можете грати без неї.
+Щоб змінити свій вибір, відкрийте <strong>Налаштування → Допомогти покращити гру</strong>.</p>
+
+<h3>Що зберігається на пристрої?</h3>
+<p>Wordly зберігає на пристрої ваш нікнейм, налаштування, незавершені ігри, статистику,
+серії ігор та історію слова дня. Очищення даних застосунку видалить локальний прогрес
+і налаштування. Нижче описано, які дані також отримують онлайн-сервіси.</p>
+
+<h3>Що відбувається під час налаштування Wordly та гри онлайн?</h3>
+<p>Коли ви підтверджуєте нікнейм або користуєтеся мультиплеєром, Wordly через Google
+Firebase Authentication створює або повторно використовує анонімний ідентифікатор гравця.
+Справжнє ім’я, електронна адреса й номер телефону для гри не потрібні. Google обробляє
+технічні дані, зокрема IP-адреси, для роботи й захисту цих сервісів.</p>
+<p>Для мультиплеєра Cloud Firestore зберігає код кімнати, ідентифікатори й нікнейми гравців,
+налаштування гри, загадані слова, прогрес, часові позначки, бали й результати. Це дає змогу
+приєднуватися до гри, бачити прогрес і формувати рейтинг. До початку гри авторизовані
+гравці з кодом кімнати можуть бачити кімнату очікування та список гравців. Після старту
+доступ до матчу та його результатів мають лише учасники. Виберіть нікнейм, яким готові
+поділитися, і не розголошуйте код кімнати.</p>
+<p>Для слова дня застосунок може запитати у Firestore спільне слово за мовою й датою.
+Якщо сервіс недоступний, застосунок вибирає слово локально.</p>
+
+<h3>Які дані надсилає добровільна аналітика на Android?</h3>
+<p>Якщо ви ввімкнете <strong>«Допомогти покращити гру»</strong>, ми використовуватимемо
+Amplitude, щоб зрозуміти, як люди користуються Wordly, які слова складні та як часто
+гравці завершують ігри. Залежно від ваших дій події можуть містити такі дані:</p>
 <ul>
-  <li>No name, email address, phone number or contacts;</li>
-  <li>No location data;</li>
-  <li>No advertising identifiers — the app contains no ads;</li>
-  <li>No analytics or behavioural tracking;</li>
-  <li>No payment data — the app is free with no in-app purchases.</li>
+<li>Запуски застосунку, вибір мови, початкове налаштування, перегляди навчання й статистики,
+час сесій і подій, платформа, версія застосунку та випадковий ідентифікатор встановлення.</li>
+<li>Режим гри, дата слова дня, довжина слова, початок і відновлення гри, факти відхилення
+спроб, кількість спроб і результати.</li>
+<li>Створення кімнат, приєднання, натискання кнопки запрошення, реванші, випадковий
+ідентифікатор матчу, роль організатора, кількість гравців, вибрані грою слова зі словника,
+їх порядок, витрачений час, бали, завершення гри та дострокові виходи.</li>
 </ul>
+<p>Wordly не передає в Amplitude введені вами варіанти відповідей, нікнейм, код кімнати
+або ідентифікатор гравця Firebase. У налаштуваннях SDK вимкнено автоматичний збір подій,
+збір рекламних ідентифікаторів, відстеження місцеперебування та IP-адрес. Для доставки
+мережевого запиту сервіс-отримувач усе одно бачить IP-адресу.</p>
+<p>Якщо вимкнути аналітику, нові події не надсилатимуться. Уже надіслані дані залишаться.
+Нижче описано, як подати запит на видалення.</p>
 
-<h2>4. How we use the data</h2>
-<p>Multiplayer data is used solely to run the game: creating rooms, showing
-who joined, displaying opponents' live progress and the final leaderboard.
-Nothing is used for advertising or profiling, and nothing is ever sold or
-shared with third parties beyond Google Firebase acting as our data
-processor.</p>
+<h3>Як довго ми зберігаємо дані?</h3>
+<p>Wordly встановлює для кожного запису кімнати, гравця та результату строк дії сім днів.
+Застосунок обмежує доступ до кімнат після закінчення цього строку. Саме закінчення строку
+дії не видаляє записи автоматично. Вони можуть залишатися у Firebase довше семи днів.
+Видалення Wordly з пристрою не видаляє анонімний обліковий запис Firebase та записи на сервері.</p>
+<p>Amplitude зберігає події відповідно до налаштувань проєкту. Для Amplitude ми використовуємо
+регіон ЄС, для Cloud Firestore — регіон Варшави. Постачальники також можуть обробляти дані
+за межами вашої країни. Ми використовуємо зашифровані з’єднання та правила доступу Firestore.
+Докладніше про <a href="https://firebase.google.com/support/privacy">захист даних у Firebase</a>
+і <a href="https://amplitude.com/privacy">політику конфіденційності Amplitude</a>.</p>
 
-<h2>5. Retention and deletion</h2>
-<ul>
-  <li>Match data (rooms, players, results) is <b>deleted automatically no
-  later than 7 days</b> after the match is created.</li>
-  <li>The shared daily word record contains no personal data and also expires
-  after 7 days.</li>
-  <li>Your nickname is stored on your device; in match records it is deleted
-  together with the match data above.</li>
-  <li>The anonymous ID exists only while the app is installed. Uninstalling
-  the app orphans it permanently.</li>
-  <li>You may request deletion of any data related to your anonymous ID by
-  contacting us (see below).</li>
-</ul>
+<h3>Діти й сім’ї</h3>
+<p>У Wordly немає текстового чату й реклами. Батьки й опікуни можуть залишити аналітику
+вимкненою або вимкнути її в налаштуваннях. Перш ніж вмикати аналітику або ділитися
+нікнеймом, дітям варто порадитися з батьками чи опікунами.</p>
 
-<h2>6. Children</h2>
-<p>Wordly is a general-audience word game with no ads, no chat beyond
-predefined game data, and no collection of personal information. We do not
-knowingly collect personal data from children.</p>
-
-<h2>7. Security</h2>
-<p>Data in transit is encrypted (HTTPS/TLS). Multiplayer data is stored in
-Google Firebase (Cloud Firestore) data centres and protected by access
-rules.</p>
-
-<h2>8. Your rights</h2>
-<p>Depending on your location (including the EEA and UK under GDPR), you may
-have the right to access, correct, delete or restrict processing of your
-data, and to lodge a complaint with a supervisory authority. Because our
-identifiers are anonymous, exercising these rights may require you to
-contact us from within the app context so we can locate your anonymous ID.
-The legal basis for processing multiplayer data is the performance of the
-game service you request (GDPR Art. 6(1)(b)).</p>
-
-<h2>9. International transfers</h2>
-<p>Multiplayer data is processed on Google Firebase infrastructure, which may
-store data on servers outside your country. Google LLC participates in
-recognised transfer frameworks and applies standard contractual clauses; see
-<a href="https://firebase.google.com/support/privacy">Firebase Privacy and
-Security</a>.</p>
-
-<h2>10. Changes</h2>
-<p>If this policy changes, the updated version will be published at this URL
-with a new effective date.</p>
-
-<h2>11. Contact</h2>
-<p>Questions or data deletion requests:
-<a href="mailto:dmgameslab@gmail.com">dmgameslab@gmail.com</a></p>
-
-<hr>
-
-<h1 lang="uk">Політика конфіденційності — Wordly: гра в слова з друзями</h1>
-<p class="muted" lang="uk">Застосунок: <b>Wordly: гра в слова з друзями</b>
-(com.denmar.wordly) · Розробник: <b>DM Games Lab (Денис Марчук)</b> ·
-Дата набрання чинності: <b>12 липня 2026</b></p>
-
-<div lang="uk">
-<h2>Коротко</h2>
-<p>Wordly — гра у вгадування слів. У ній немає акаунтів, реклами й
-аналітичних трекерів, ми не продаємо дані. З пристрою передається лише
-мінімум, потрібний для онлайн-мультиплеєра: анонімний ідентифікатор, нік,
-який ви самі вводите, та ігровий прогрес під час матчу. Мультиплеєрні дані
-автоматично видаляються протягом 7 днів.</p>
-
-<h2>1. Які дані ми збираємо</h2>
-<ul>
-  <li><b>Анонімний ідентифікатор</b> — випадковий ID, який створює Google
-  Firebase Authentication для мультиплеєра. Він не пов'язаний з вашим ім'ям,
-  поштою чи телефоном.</li>
-  <li><b>Нік</b> — ім'я до 16 символів, яке ви вводите самі; його бачать інші
-  гравці у вашій кімнаті. Не вказуйте справжнє повне ім'я, якщо не хочете ним
-  ділитися.</li>
-  <li><b>Ігрові дані в мультиплеєрі</b> — прогрес у матчі (введені слова
-  в межах матчу, позиція, результати й час), щоб суперники бачили перебіг
-  змагання.</li>
-  <li><b>Технічні дані</b> — Google Firebase як хостинг-провайдер тимчасово
-  обробляє стандартну технічну інформацію (наприклад, IP-адресу) для надання
-  сервісу.</li>
-</ul>
-
-<h2>2. Дані лише на вашому пристрої</h2>
-<p>Статистика, стріки, налаштування (мова, тема, звук), незавершені партії та
-історія слова дня зберігаються локально й нікуди не передаються. Видалення
-застосунку видаляє їх.</p>
-
-<h2>3. Чого ми НЕ збираємо</h2>
-<ul>
-  <li>імен, email, телефонів, контактів;</li>
-  <li>геолокації;</li>
-  <li>рекламних ідентифікаторів — реклами в грі немає;</li>
-  <li>аналітики й трекінгу поведінки;</li>
-  <li>платіжних даних — гра безкоштовна, без вбудованих покупок.</li>
-</ul>
-
-<h2>4. Як використовуються дані</h2>
-<p>Виключно для роботи гри: створення кімнат, список гравців, живий прогрес
-суперників, підсумкова таблиця. Жодної реклами, профілювання чи продажу
-даних; єдина третя сторона — Google Firebase як обробник даних.</p>
-
-<h2>5. Зберігання та видалення</h2>
-<ul>
-  <li>Дані матчів (кімнати, гравці, результати) <b>автоматично видаляються
-  не пізніше ніж через 7 днів</b> після створення матчу.</li>
-  <li>Запис спільного «слова дня» не містить персональних даних і теж зникає
-  через 7 днів.</li>
-  <li>Анонімний ID існує, лише поки встановлений застосунок.</li>
-  <li>Видалення даних, пов'язаних із вашим ID, можна запросити за контактом
-  нижче.</li>
-</ul>
-
-<h2>6. Діти</h2>
-<p>Wordly — гра для загальної аудиторії: без реклами, без вільного чату і без
-збору персональної інформації. Ми свідомо не збираємо персональні дані
-дітей.</p>
-
-<h2>7. Безпека</h2>
-<p>Передача даних шифрується (HTTPS/TLS); дані мультиплеєра зберігаються в
-Google Firebase (Cloud Firestore) і захищені правилами доступу.</p>
-
-<h2>8. Ваші права</h2>
-<p>Залежно від вашої юрисдикції (зокрема ЄЕЗ і Велика Британія за GDPR) ви
-маєте право на доступ до своїх даних, їх виправлення, видалення чи обмеження
-обробки, а також на скаргу до наглядового органу. Оскільки наші
-ідентифікатори анонімні, для реалізації цих прав може знадобитися звернення
-з контексту застосунку, щоб ми могли знайти ваш анонімний ID. Правова
-підстава обробки мультиплеєрних даних — надання ігрового сервісу на ваш
-запит (ст. 6(1)(b) GDPR).</p>
-
-<h2>9. Міжнародна передача даних</h2>
-<p>Мультиплеєрні дані обробляються на інфраструктурі Google Firebase, сервери
-якої можуть розташовуватися за межами вашої країни. Google LLC застосовує
-визнані механізми передачі даних і стандартні договірні положення.</p>
-
-<h2>10. Зміни</h2>
-<p>Оновлення політики публікуються за цією ж адресою з новою датою.</p>
-
-<h2>11. Контакт</h2>
-<p>Питання та запити на видалення даних:
-<a href="mailto:dmgameslab@gmail.com">dmgameslab@gmail.com</a></p>
-</div>
-
+<h3 id="deletion-uk">Ваші права, вибір і видалення даних</h3>
+<p>Там, де діє GDPR, ми обробляємо дані, необхідні для надання замовленого вами ігрового
+сервісу, на підставі статті 6(1)(b). Підставою для добровільної аналітики є ваша згода
+згідно зі статтею 6(1)(a). Ви можете відкликати згоду будь-коли. Це не впливає на законність
+попередньої обробки. Залежно від країни ви можете мати право на доступ, виправлення,
+видалення й перенесення даних, обмеження обробки, заперечення проти неї та подання скарги
+до органу захисту даних.</p>
+<p>Щоб попросити видалити анонімний обліковий запис Firebase, записи матчів чи дані
+аналітики або поставити запитання про конфіденційність, напишіть у DM Games Lab на
+<a href="mailto:dmgameslab@gmail.com">dmgameslab@gmail.com</a>. Вкажіть назву Wordly
+і що саме потрібно видалити. Якщо йдеться про матч, за можливості додайте приблизну дату
+й нікнейм. Через випадкові ідентифікатори нам можуть знадобитися додаткові відомості,
+щоб знайти записи та перевірити, чи вони належать вам. Не надсилайте паролі або документи,
+що посвідчують особу.</p>
+<p>Зміни публікуватимемо за цією адресою з оновленою датою набрання чинності.</p>
+<p><a href="#en" lang="en">English ↑</a></p>
+</section>
+</main>
 </body>
 </html>
